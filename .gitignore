@@ -1,0 +1,7 @@
+# Metadatos de Windows / WSL
+*:Zone.Identifier
+
+# Carpetas de compilación de ROS 2
+build/
+install/
+log/
